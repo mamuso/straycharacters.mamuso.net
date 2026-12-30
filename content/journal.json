@@ -1,5 +1,15 @@
 [
   {
+    "slug": "specimen-244",
+    "specimenNumber": 244,
+    "image": "/pics/specimen-244.jpg",
+    "title": "nom!",
+    "alt": "Glowing red bubble-lettered nom! storefront sign at night, with an out-of-focus white pedestrian walk signal in the upper left foreground",
+    "date": "2026-11-18",
+    "location": "New York",
+    "locationSource": "openstreetmap"
+  },
+  {
     "slug": "specimen-243",
     "specimenNumber": 243,
     "image": "/pics/specimen-243.jpg",
