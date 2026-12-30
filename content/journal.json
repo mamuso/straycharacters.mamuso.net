@@ -1,5 +1,104 @@
 [
   {
+    "slug": "specimen-254",
+    "specimenNumber": 254,
+    "image": "/pics/specimen-254.jpg",
+    "title": "Salida de Urgencia",
+    "alt": "Red SALIDA DE URGENCIA sign on a cream wall next to a metal shutter",
+    "date": "2026-12-29",
+    "location": "Valencia",
+    "locationSource": "openstreetmap"
+  },
+  {
+    "slug": "specimen-253",
+    "specimenNumber": 253,
+    "image": "/pics/specimen-253.jpg",
+    "title": "Huelga General",
+    "alt": "Red poster reading HUELGA GENERAL POR LA VIVIENDA with a raised fist, on a graffiti-covered wall",
+    "date": "2026-12-29",
+    "location": "Valencia",
+    "locationSource": "openstreetmap"
+  },
+  {
+    "slug": "specimen-252",
+    "specimenNumber": 252,
+    "image": "/pics/specimen-252.jpg",
+    "title": "Duro",
+    "alt": "White lightbox sign reading DURO projecting from a building facade",
+    "location": "Valencia",
+    "date": "2026-12-29"
+  },
+  {
+    "slug": "specimen-251",
+    "specimenNumber": 251,
+    "image": "/pics/specimen-251.jpg",
+    "title": "Sonic",
+    "alt": "Narrow vertical red SONIC sticker on a graffiti-covered wooden door",
+    "date": "2026-12-28",
+    "location": "Valencia",
+    "locationSource": "openstreetmap"
+  },
+  {
+    "slug": "specimen-250",
+    "specimenNumber": 250,
+    "image": "/pics/specimen-250.jpg",
+    "title": "Paella Party",
+    "alt": "Weathered red and cream poster announcing a PAELLA PARTY en el Casal Fallera",
+    "date": "2026-12-28",
+    "location": "Valencia",
+    "locationSource": "openstreetmap"
+  },
+  {
+    "slug": "specimen-249",
+    "specimenNumber": 249,
+    "image": "/pics/specimen-249.jpg",
+    "title": "Dos",
+    "alt": "Large yellow three-dimensional letters spelling DOS on a curved storefront fascia",
+    "date": "2026-12-28",
+    "location": "Valencia",
+    "locationSource": "openstreetmap"
+  },
+  {
+    "slug": "specimen-248",
+    "specimenNumber": 248,
+    "image": "/pics/specimen-248.jpg",
+    "title": "Mercat de Russafa",
+    "alt": "MERCAT DE RUSSAFA lettering along the top of the market facade against a blue sky",
+    "date": "2026-12-28",
+    "location": "Valencia",
+    "locationSource": "openstreetmap"
+  },
+  {
+    "slug": "specimen-247",
+    "specimenNumber": 247,
+    "image": "/pics/specimen-247.jpg",
+    "title": "Garaje Pedro III",
+    "alt": "Black and white GARAJE PEDRO III sign projecting from a pale brick wall",
+    "date": "2026-12-28",
+    "location": "Valencia",
+    "locationSource": "openstreetmap"
+  },
+  {
+    "slug": "specimen-246",
+    "specimenNumber": 246,
+    "image": "/pics/specimen-246.jpg",
+    "title": "Klub",
+    "alt": "Red round sign with blue KLUB lettering half hidden behind green cypress branches",
+    "date": "2026-12-28",
+    "location": "Valencia",
+    "locationSource": "openstreetmap"
+  },
+  {
+    "slug": "specimen-245",
+    "specimenNumber": 245,
+    "image": "/pics/specimen-245.jpg",
+    "title": "Chica",
+    "alt": "Torn yellow and handwritten paper flyers taped around a dark lamppost, one reading CHICA",
+    "date": "2026-12-28",
+    "location": "Valencia",
+    "locationSource": "openstreetmap"
+  },
+  {
     "slug": "specimen-244",
     "specimenNumber": 244,
     "image": "/pics/specimen-244.jpg",
